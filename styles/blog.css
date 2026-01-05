@@ -1,0 +1,11 @@
+        .my-blog{
+            display: flex;
+        }
+        .blog{
+            background-color:bisque;
+            border: 20px solid tomato;
+            width: 300px;
+            margin: 20px;
+            text-align: justify;
+            padding: 10px;
+        }
